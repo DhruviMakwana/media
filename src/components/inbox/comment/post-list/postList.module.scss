@@ -1,0 +1,23 @@
+.postCardMain {
+    padding: 24px;
+}
+
+.postList {
+    width: 100%;
+
+}
+
+
+// Responsive Breakpoints ==============================
+
+@media screen and (max-width: 991px) {
+    .postCardMain {
+        padding: 16px;
+    }
+}
+
+@media screen and (max-width: 320px) {
+    .postCardMain {
+        padding: 8px;
+    }
+}

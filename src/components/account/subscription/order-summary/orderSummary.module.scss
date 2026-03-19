@@ -1,0 +1,544 @@
+.orderSummaryMain {
+    max-height: calc(100vh - 80px);
+    overflow-y: auto;
+
+    &::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+
+
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--color-primary);
+        border-radius: 8px;
+    }
+
+
+    &::-webkit-scrollbar-track {
+        background: var(--color-bg-light);
+    }
+}
+
+.planBox {
+    padding: 16px 0px;
+    background-color: var(--color-bg-white);
+
+    .planBoxDetails {
+        padding: 0px 24px 24px 24px;
+        border-bottom: 1px solid var(--border-color-3);
+
+        .planBoxDetailsLeft {
+            display: flex;
+
+            .planBoxImg {
+                width: 67px;
+                height: 67px;
+                border-radius: 50%;
+                background-color: var(--color-bg-4);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+
+
+
+                img {
+                    display: block;
+                    width: 30px;
+                    height: 30px;
+                }
+
+                .planBoxImgGrowth {
+                    width: 50px;
+                    height: 30px;
+                }
+
+                .planBoxImgAgency {
+                    width: 30px;
+                    height: 50px;
+                }
+
+                .planBoxImgFree {
+                    width: 43px;
+                    height: 38px;
+                }
+            }
+
+            .planBoxDetailsText {
+                padding-left: 20px;
+
+                h3 {
+                    font-weight: 700;
+                    font-size: 24px;
+                    letter-spacing: -1px;
+                    color: var(--color-title);
+                    margin-bottom: 8px;
+                }
+
+                p {
+                    font-weight: 500;
+                    font-size: 18px;
+                    letter-spacing: 0px;
+                    color: var(--color-subtitle);
+                    margin-bottom: 0;
+
+                }
+            }
+        }
+
+        .planBoxDetailsRight {
+            display: flex;
+            align-items: flex-end;
+            flex-direction: column;
+
+
+
+            .planDateAmt {
+                font-weight: 700;
+                font-size: 24px;
+                letter-spacing: -1px;
+                text-align: center;
+                color: var(--color-title);
+                margin-bottom: 0;
+            }
+        }
+    }
+
+
+}
+
+.orderSummaryDetails {
+    padding: 0px 24px 16px 24px;
+}
+
+
+.orderSummaryList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--border-color-3);
+        padding: 8px 0px;
+        display: flex;
+        justify-content: space-between;
+
+        &:last-child {
+            border-bottom: 0;
+        }
+
+        p {
+
+            font-size: 16px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 0;
+
+            &:first-child {
+                font-weight: 400;
+                text-align: left;
+            }
+
+            &:last-child {
+                font-weight: 600;
+                text-align: right;
+            }
+        }
+
+
+
+    }
+}
+
+.PaymentSummaryMain {
+    padding: 0px 0px 0px 0;
+    border-left: 1px solid var(--border-color-3);
+    position: relative;
+    min-height: calc(100vh - 80px);
+
+
+    .PaymentSummaryHeder {
+        padding: 16px 24px;
+        border-bottom: 1px solid var(--border-color-3);
+        position: sticky;
+        top: 0;
+        background: var(--color-bg-white);
+
+        h3 {
+            font-weight: 600;
+            font-size: 18px;
+            letter-spacing: -1px;
+            color: var(--color-title);
+            margin-bottom: 0px;
+        }
+    }
+}
+
+.PaymentSummaryList {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    li {
+
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0px;
+
+        p {
+
+            font-size: 16px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 0;
+
+            &:first-child {
+                font-weight: 400;
+                text-align: left;
+            }
+
+            &:last-child {
+                font-weight: 600;
+                text-align: right;
+            }
+        }
+
+
+
+    }
+}
+
+.PaymentSummaryFooter {
+    position: absolute;
+    bottom: 0px;
+    width: 100%;
+    left: 0;
+    border-top: 1px solid var(--border-color-3);
+    padding: 24px;
+    background-color: var(--color-bg-white);
+
+    .PaymentTotal {
+        display: flex;
+        justify-content: space-between;
+        margin: 0 0 18px 0;
+        padding: 0;
+
+        li {
+            display: flex;
+            justify-content: space-between;
+            width: 100%;
+
+            p {
+                font-weight: 600;
+                font-size: 18px;
+                line-height: 1.4;
+                letter-spacing: 0px;
+                color: var(--color-title);
+                margin-bottom: 0;
+
+                &:first-child {
+                    text-align: left;
+                }
+
+                &:last-child {
+                    text-align: right;
+                }
+            }
+
+
+
+        }
+
+
+    }
+
+    .btnGroup {
+        padding: 0px;
+    }
+}
+
+.paymentBtn {
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 1.4%;
+    letter-spacing: 0px;
+    width: 100%;
+}
+
+.PaymentSummaryListMain {
+    max-height: 590px;
+    overflow-y: auto;
+    padding: 16px 24px;
+
+    &::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+    }
+
+
+    &::-webkit-scrollbar-thumb {
+        background-color: var(--color-primary);
+        border-radius: 8px;
+    }
+
+
+    &::-webkit-scrollbar-track {
+        background: var(--color-bg-light);
+    }
+}
+
+
+// Responsive
+
+@media screen and (max-width: 1399px) {
+    .planBox {
+
+        .planBoxDetails {
+            .planBoxDetailsLeft {
+
+
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    background-color: var(--color-bg-4);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+
+
+                    img {
+                        display: block;
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgGrowth {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgAgency {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgFree {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                .planBoxDetailsText {
+                    padding-left: 20px;
+
+                    h3 {
+                        font-size: 22px;
+                    }
+
+                    p {
+                        font-size: 18px;
+
+
+                    }
+                }
+            }
+
+            .planBoxDetailsRight {
+
+                .planDateAmt {
+                    font-size: 22px;
+                }
+            }
+        }
+
+
+    }
+
+}
+
+@media screen and (max-width: 1199px) {
+    .planBox {
+
+        .planBoxDetails {
+            .planBoxDetailsLeft {
+                flex-wrap: wrap;
+                gap: 10px;
+
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    background-color: var(--color-bg-4);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+
+
+                    img {
+                        display: block;
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgGrowth {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgAgency {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgFree {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                .planBoxDetailsText {
+                    padding-left: 0px;
+
+                    h3 {
+                        font-size: 20px;
+                    }
+
+                    p {
+                        font-size: 17px;
+
+
+                    }
+                }
+            }
+
+            .planBoxDetailsRight {
+
+                .planDateAmt {
+                    font-size: 20px;
+                }
+            }
+        }
+
+
+    }
+
+    .PaymentSummaryFooter {
+        position: initial;
+    }
+
+    .PaymentSummaryMain {
+        min-height: initial;
+        border-left: none;
+    }
+
+    .orderSummaryMain {
+        max-height: initial;
+    }
+
+}
+
+@media screen and (max-width: 991px) {
+
+    .planBox {
+        padding-top: 0;
+
+        .planBoxDetails {
+            padding: 16px;
+            border-top: 1px solid var(--border-color-3);
+
+            .planBoxDetailsLeft {
+                flex-wrap: initial;
+                gap: 10px;
+
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    border-radius: 50%;
+                    background-color: var(--color-bg-4);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    flex-shrink: 0;
+
+
+                    img {
+                        display: block;
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgGrowth {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgAgency {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgFree {
+                        width: 30px;
+                        height: 30px;
+                    }
+                }
+
+                .planBoxDetailsText {
+                    padding-left: 5px;
+
+                    h3 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 15px;
+
+
+                    }
+                }
+            }
+
+            .planBoxDetailsRight {
+
+                .planDateAmt {
+                    font-size: 18px;
+                }
+            }
+        }
+
+
+    }
+
+
+    .PaymentSummaryMain {
+
+        .PaymentSummaryHeder {
+            border-top: 1px solid var(--border-color-3);
+            padding: 16px;
+        }
+
+    }
+
+    .orderSummaryDetails {
+        padding: 0px 16px 16px 16px;
+    }
+
+    .PaymentSummaryListMain {
+        padding: 16px;
+    }
+
+    .PaymentSummaryFooter {
+        padding: 16px;
+    }
+
+
+}
+
+@media screen and (max-width: 767px) {}

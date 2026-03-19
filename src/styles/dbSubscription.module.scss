@@ -1,0 +1,468 @@
+.subscriptionMain {
+    position: relative;
+    z-index: 1;
+}
+
+.subscriptionPlanChangeMain {
+    padding: 24px;
+}
+
+.invoiceTitle {
+    padding: 16px 24px;
+
+    h2 {
+        font-weight: 600;
+        font-size: 20px;
+        letter-spacing: -1px;
+        color: var(--color-title);
+        margin-bottom: 0;
+    }
+}
+
+.invoiceTableMain {
+    padding: 0px 24px 24px 24px;
+    overflow-y: auto;
+    max-height: 700px;
+}
+
+.planBox {
+    padding: 16px 0px;
+    background-color: var(--bg-color-white);
+    border-bottom: 1px solid var(--border-color-3);
+
+    .planBoxHead {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 16px;
+        align-items: center;
+        padding: 0 24px;
+
+        .planBoxHeadLeft {
+            p {
+                font-weight: 500;
+                font-size: 14px;
+                letter-spacing: 0px;
+                color: var(--color-text-1);
+                margin-bottom: 0;
+            }
+        }
+
+        .planBoxHeadRight {
+            .planBoxHeadBtn {
+                display: flex;
+                gap: 16px;
+            }
+        }
+    }
+
+    .planBoxDetails {
+        margin-bottom: 18px;
+        padding: 0 24px;
+
+        .planBoxDetailsLeft {
+            display: flex;
+
+            .planBoxImg {
+                width: 67px;
+                height: 67px;
+                border-radius: 50%;
+                background-color: var(--color-bg-4);
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+
+
+                img {
+                    display: block;
+                    width: 30px;
+                    height: 30px;
+                }
+
+                .planBoxImgGrowth {
+                    width: 50px;
+                    height: 30px;
+                }
+
+                .planBoxImgAgency {
+                    width: 30px;
+                    height: 50px;
+                }
+
+                .planBoxImgFree {
+                    width: 43px;
+                    height: 38px;
+                }
+            }
+
+            .planBoxDetailsText {
+                padding-left: 20px;
+
+                h3 {
+                    font-weight: 700;
+                    font-size: 24px;
+                    letter-spacing: -1px;
+                    color: var(--color-title);
+                    margin-bottom: 8px;
+                    display: flex;
+                    gap: 8px;
+                    align-items: center;
+                }
+
+                p {
+                    font-weight: 500;
+                    font-size: 18px;
+                    letter-spacing: 0px;
+                    color: var(--color-subtitle);
+                    margin-bottom: 0;
+
+                }
+            }
+        }
+
+        .planBoxDetailsRight {
+            display: flex;
+            align-items: flex-end;
+            flex-direction: column;
+
+            .planDateName {
+                font-weight: 400;
+                font-size: 12px;
+                letter-spacing: 0px;
+                color: var(--color-subtitle);
+                margin-bottom: 0;
+            }
+
+            .planDate {
+                font-weight: 500;
+                font-size: 14px;
+                letter-spacing: 0px;
+                color: var(--color-title);
+                margin-bottom: 0;
+            }
+        }
+    }
+
+    .planBoxCardMain {
+        padding: 0 24px 24px 24px;
+        margin-bottom: 18px;
+        border-bottom: 1px solid var(--border-color-3);
+    }
+}
+
+.planBoxDetailsSum {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+
+    ul {
+        background-color: var(--color-bg-2);
+        padding: 12px;
+        border-radius: 12px;
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+
+        li {
+
+
+            p {
+                font-weight: 400;
+                font-size: 12px;
+                letter-spacing: 0px;
+                margin-bottom: 0;
+                display: flex;
+                gap: 4px;
+                margin-bottom: 7px;
+
+                &:first-child {
+                    color: var(--color-subtitle);
+                }
+
+                &:last-child {
+                    color: var(--color-title);
+                }
+            }
+        }
+    }
+}
+
+
+
+// Responsive
+
+
+@media (max-width: 1399px) {
+    .planBox {
+
+
+        .planBoxDetails {
+            .planBoxDetailsLeft {
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+                }
+
+                .planBoxDetailsText {
+                    h3 {
+                        font-size: 20px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+
+        }
+    }
+
+    .invoiceTitle {
+
+        h2 {
+            font-size: 18px;
+        }
+    }
+}
+
+@media (max-width: 1199px) {
+    .planBox {
+
+
+        .planBoxDetails {
+            .planBoxDetailsLeft {
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    flex-shrink: 0;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+                }
+
+                .planBoxDetailsText {
+                    h3 {
+                        font-size: 20px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+
+        }
+    }
+
+    .invoiceTitle {
+
+        h2 {
+            font-size: 18px;
+        }
+    }
+
+}
+
+@media (max-width: 991px) {
+    .planBox {
+        .planBoxHead {
+            padding: 0 16px;
+
+        }
+
+        .planBoxDetails {
+            padding: 0 16px;
+
+            .planBoxDetailsLeft {
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    flex-shrink: 0;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    .planBoxImgGrowth {
+                        width: 30px;
+                        height: 24px;
+                    }
+
+                    .planBoxImgAgency {
+                        width: 24px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgFree {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                }
+
+                .planBoxDetailsText {
+                    h3 {
+                        font-size: 20px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+
+        }
+
+        .planBoxCardMain {
+            padding: 0 16px;
+        }
+    }
+
+    .invoiceTitle {
+        padding: 16px;
+
+        h2 {
+            font-size: 18px;
+        }
+    }
+
+    .invoiceTableMain {
+        padding: 0 16px;
+    }
+
+    .subscriptionPlanChangeMain {
+        padding: 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+    .planBox {
+        .planBoxHead {
+            padding: 0 16px;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        .planBoxDetails {
+            padding: 0 16px;
+
+            .planBoxDetailsLeft {
+
+
+                .planBoxImg {
+                    width: 50px;
+                    height: 50px;
+                    flex-shrink: 0;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    .planBoxImgGrowth {
+                        width: 30px;
+                        height: 24px;
+                    }
+
+                    .planBoxImgAgency {
+                        width: 24px;
+                        height: 30px;
+                    }
+
+                    .planBoxImgFree {
+                        width: 30px;
+                        height: 30px;
+                    }
+
+                }
+
+                .planBoxDetailsText {
+                    padding-left: 10px;
+
+                    h3 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 15px;
+                    }
+                }
+            }
+
+
+        }
+
+        .planBoxCardMain {
+            padding: 0 16px;
+        }
+    }
+
+    .invoiceTitle {
+
+        h2 {
+            font-size: 18px;
+        }
+    }
+
+}
+
+
+// subscription tab added start
+.susbcriptiontab {
+    padding: 23px 24px 21px;
+    border-bottom: 1px solid var(--border-color-3);
+
+    h5 {
+        color: var(--color-title);
+        font-weight: 600;
+        font-size: 14px;
+        line-height: 140%;
+        margin-bottom: 0;
+
+    }
+}
+
+.subscriptionTabList {
+    position: absolute;
+    top: 12px;
+    right: 24px;
+}
+
+@media (max-width: 992px) {
+    .susbcriptiontab {
+        border-top: 1px solid var(--border-color-3);
+    }
+
+}
+
+@media (max-width: 479px) {
+    .susbcriptiontab {
+        padding: 12px 16px 60px;
+        text-align: center;
+
+    }
+
+    .subscriptionTabList {
+        top: 40px;
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+}
+
+// subscription tab added end 

@@ -1,0 +1,36 @@
+.faq-section{
+    background: var(--faq-bg-color);
+    .section-top{
+    max-width: 810px;
+    margin: 0 auto;
+    padding: 0 10px;
+    width: 100%;
+    text-align: center;
+    }
+   
+    .faq-img-border {
+      background: linear-gradient(270deg, rgba(138, 255, 209, 0.4) 0%, rgba(247, 79, 100, 0.4) 100%);
+      padding: 8px; 
+      border-radius: 20px;
+      width: 100%;
+      display: inline-block; 
+      .faq-img {
+        padding: 15px;
+        background-color: var(--color-bg-white);
+        border-radius: 16px; 
+        img{
+          width: 100%;
+          height: auto;
+        }
+    }
+    }
+
+}
+@media only screen and (max-width: 767px) {
+    .faq-section{      
+      .faq-img-border{
+        margin-top: 10px;
+    }
+    }
+  
+}

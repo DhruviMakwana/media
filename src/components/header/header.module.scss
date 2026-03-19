@@ -1,0 +1,292 @@
+.header {
+    position: absolute;
+    overflow: visible;
+    top: 0;
+    width: 100%;
+    z-index: 1024;
+    background: var(--color-section-1);
+    padding: 24px 0;
+    .headerContainer{
+        max-width: 1150px;
+    }
+    .navbar {
+        height: 50px;
+        padding: 0;
+        background: var(--color-section-1);
+
+        .navbarBrand {
+            font-size: 24px;
+            font-weight: 700;
+            color: #000;
+            text-decoration: none;
+
+            img {
+                max-width: 142px;
+                display: block;
+                height: auto;
+            }
+        }
+
+        .navbarToggle {
+            box-shadow: none;
+            border: none;
+            outline: none;
+            padding: 0;
+
+            &:focus {
+                box-shadow: none;
+            }
+        }
+
+
+        .navbarMenuMain {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+
+
+            .navbarMenu {
+                display: flex;
+                justify-content: center;
+                padding: 0 10px;
+                flex: 1;
+                .navbarLink {
+                    position: relative;
+                    font-weight: 600;
+                    font-size: 16px;
+                    line-height: 1.4;
+                    letter-spacing: 0px;
+                    color: var(--color-nav);
+                    padding: 0;
+                    transition: all 0.2s linear;
+                    margin-right: 32px;
+                    &:last-child{
+                        margin-right: 20px;
+                    }
+                    &:hover,
+                    &.active,
+                    &:focus {
+                        color: var(--color-primary);
+                        transition: all 0.2s linear;
+                    }
+
+
+                }
+            }
+        }
+
+        .navbarLoginLink {
+            .navbarLoginButton{
+
+                // color: var(--color-white);
+                // padding: 13px 24px 11px;                
+                // font-weight: 600;
+                // background-color: var(--color-primary);
+                // font-size: 18px;                
+                // text-align: center;
+                // border: 0;
+                // line-height: 25px;
+                min-width: 194px;
+                padding: 12px 24px 12px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                font-size: 16px;
+                font-weight: 500;
+                // transition: 0.3s ease-in-out;                
+                img{
+                    margin-left: 8px;
+                }
+            }
+        }
+    }
+}
+.stickyHeader{
+    width: 100%;
+    position: fixed;
+    top: 0; 
+    z-index: 999;
+    left: 0;
+    transition: ease-in-out all 0.3s;
+    animation: smoothScroll 1s forwards;
+    box-shadow: 0 2px 2px rgba(0, 0, 0, 0.1), 0 3px 2px rgba(0, 0, 0, 0.1);
+
+     background: rgb(253, 250, 245);    
+    color: #000;    
+    padding: 15px 0;
+}
+/* header sticky css start */
+@keyframes smoothScroll {
+0% {
+    transform: translateY(-30px);
+}
+
+100% {
+    transform: translateY(0px);
+}
+}
+// .mobileBtn{
+//     display: none;
+// }
+// Responsive Breakpoints ==============================
+.closeIcon{
+    display: none;
+}
+@media (max-width: 1440px) {}
+
+@media (max-width: 1399px) {}
+
+@media (max-width: 1200px) {
+.header {
+    padding: 16px 0;
+   
+    .navbar {
+        .navbarBrand {
+            font-size: 24px;
+            font-weight: 700;
+            color: #000;
+            text-decoration: none;
+
+            img {
+                max-width: 130px;
+                display: block;
+                height: auto;
+            }
+        }
+        .navbarMenuMain {
+            width: 100%;
+            
+            .navbarMenu {
+                display: flex;
+                justify-content: center;
+               
+
+                .navbarLink {
+                    font-size: 15px;                                        
+                    margin-right: 25px;                    
+                   
+                }
+            }
+        }
+
+        .navbarLoginLink {
+            .navbarLoginButton{
+
+                // color: var(--color-white);
+                // padding: 13px 24px 11px;                
+                // font-weight: 600;
+                // background-color: var(--color-primary);
+                // font-size: 18px;                
+                // text-align: center;
+                // border: 0;
+                // line-height: 25px;
+                min-width: 150px;
+                padding: 9px 10px 9px;
+                // transition: 0.3s ease-in-out;                
+            }
+        }
+    }
+}
+
+}
+
+
+
+@media (max-width: 767px) {
+    .header {
+        height: initial;
+        padding: 15px 0;
+
+        .headerContainer {
+            padding: 0;
+        }
+
+        .navbar {
+            background-color: var(--color-section-1);
+            // background-color: #fff;
+            // height: 100%;
+            // position:fixed;
+
+            .navbarBrand {
+                margin-left: 15px;
+            }
+
+            .navbarToggle {
+                margin-right: 15px;
+                img{
+                    height: 40px;
+                    width: 40px;
+                }
+            }
+
+            .navbarCollapse {
+                background-color: var(--color-section-1);
+                 position: fixed;
+                top: 0;
+                left: -100%;
+                transition: left 0.5s ease-in-out;
+                background-color: #fff;
+                width: 100%;                
+                //   box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+                height: 100dvh;
+            }
+             &.show{
+                left: 0;
+            }    
+
+            .navbarMenuMain {
+                padding: 50px 0px 20px;                
+                flex-direction: column;
+                justify-content: start;
+                align-items: start;
+               
+                .navbarMenu {
+                    padding: 0;
+                    width: 100%;
+                    .navbarLink {
+                        padding-bottom: 12px; 
+                        margin-bottom: 12px; 
+                        margin-right: 0;
+                        padding-left: 20px;      
+                        border-bottom: 1px solid #ddd; 
+                        display: block;
+                        &:last-child{
+                            margin-right: 0;
+                        }
+                    }
+                }
+            }
+
+            .navbarLoginLink {
+                padding: 0 20px 30px 20px;
+                display: inline-block;
+                .navbarLoginButton{
+                    font-size: 15px;
+                    padding: 8px 10px;
+                    min-width: 140px;
+                    img{
+                        margin-left: 3px;
+                    }
+                }
+            }
+        }
+    }
+    .closeIcon{
+        display: block;
+        position: absolute;
+        right: 20px;
+        height: 30px;
+        width: 32px;
+        top: 25px;
+}
+}
+.navbar-collapse.collapse.show{
+    left: -100%;
+}
+
+@media (max-width: 575px) {
+
+    
+}

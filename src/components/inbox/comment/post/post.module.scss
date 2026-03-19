@@ -1,0 +1,255 @@
+.postCardReply {
+    display: flex;
+    gap: 10px;
+}
+
+.postContentTime {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 4px;
+    padding-left: 40px;
+
+    .postCmtName {
+        font-weight: 400;
+        font-size: 12px;
+        letter-spacing: 0PX;
+        color: var(--color-subtitle);
+        margin-bottom: 0px;
+    }
+
+    .postCmtDate {
+        font-weight: 400;
+        font-size: 12px;
+        letter-spacing: 0PX;
+        color: var(--color-subtitle);
+        margin-bottom: 0px;
+    }
+}
+
+.postBox {
+    padding-bottom: 20px;
+
+    .postBoxWrapper {
+        width: 70%;
+
+        .postBoxGroup {
+            display: flex;
+        }
+
+
+
+        .postContent {
+            padding-left: 8px;
+            width: 100%;
+        }
+
+        .postCardReplyMain {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .postCardUpload {
+            .postUploadImage {
+                margin-bottom: 10px;
+
+                img {
+                    width: 220px;
+                    height: 153px;
+                }
+
+                video {
+                    width: 220px;
+                    height: 153px;
+                }
+
+                iframe {
+                    width: 220px;
+                    height: 153px;
+                }
+            }
+        }
+    }
+}
+
+.postBoxImage {
+    flex-shrink: 0;
+    position: relative;
+    z-index: 0;
+
+
+    img {
+        width: 32px;
+        height: 32px;
+    }
+}
+
+.postCard {
+    padding: 12px;
+    border-radius: 12px;
+    background-color: var(--color-bg-white);
+    width: 100%;
+
+    .postCardTitle {
+        h5 {
+            font-weight: 500;
+            font-size: 16px;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 12px;
+        }
+
+    }
+}
+
+.postBox {
+    position: relative;
+
+    &.nestingPost {
+        padding-left: 32px;
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 15px;
+            width: 1px;
+            height: 100%;
+            background: var(--border-color-3);
+            border-radius: 12px;
+            z-index: 0;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            top: 35px;
+            left: 15px;
+            width: 17px;
+            height: 1px;
+            background: var(--border-color-3);
+            border-radius: 12px;
+            z-index: 0;
+
+        }
+    }
+}
+
+.ifNesting {
+    &::before {
+        content: "";
+        position: absolute;
+        top: 20px;
+        left: 15px;
+        width: 1px;
+        height: 100%;
+        background: var(--border-color-3);
+        border-radius: 12px;
+        z-index: 0;
+    }
+}
+
+.postCard {
+    &.postCardGray {
+        background-color: #F9EEDE;
+    }
+}
+
+.postBoxReplySearch {
+    width: 90%;
+    padding-left: 40px;
+    padding-top: 20px;
+}
+
+
+// Responsive
+
+
+
+@media screen and (max-width: 1399px) {
+    .postBox {
+        .postBoxWrapper {
+            width: 80%;
+        }
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .postBox {
+        .postBoxWrapper {
+            width: 100%;
+        }
+    }
+
+    .postBoxReplySearch {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 768px) {
+    .postBox {
+        padding-bottom: 16px;
+
+        .postBoxWrapper {
+            width: 100%;
+
+            .postCardReplyMain {
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+        }
+    }
+
+    .postBoxReplySearch {
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 480px) {
+    .postContentTime {
+        .postCmtDate {
+            font-size: 12px;
+        }
+
+        .postCmtName {
+            font-size: 12px;
+        }
+    }
+
+    .postCardReply {
+        gap: 5px;
+    }
+
+
+}
+
+@media screen and (max-width: 375px) {
+    .postContentTime {
+        .postCmtDate {
+            font-size: 11px;
+        }
+
+        .postCmtName {
+            font-size: 11px;
+        }
+    }
+
+
+
+
+}
+
+@media screen and (max-width: 320px) {
+    .postContentTime {
+        .postCmtDate {
+            font-size: 10px;
+        }
+
+        .postCmtName {
+            font-size: 10px;
+        }
+    }
+
+
+}

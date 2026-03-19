@@ -1,0 +1,33 @@
+.loaderContainer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.6);
+  z-index: 999;
+  .spinner {
+    color: var(--color-primary);
+  }
+}
+
+.modalLoaderContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.6);
+  z-index: 999;
+  .spinner {
+    color: var(--color-primary);
+  }
+  border-radius: 12px;
+}
+

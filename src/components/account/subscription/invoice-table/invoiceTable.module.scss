@@ -1,0 +1,57 @@
+// components/InvoiceTable.module.scss
+
+.invoiceTable {
+
+    thead {
+        th {
+            background-color: var(--color-bg-light);
+            border: none;
+            padding: 8px 12px;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--color-subtitle);
+            white-space: nowrap;
+        }
+    }
+
+    tbody {
+        td {
+            background-color: var(--color-bg-white);
+            border-bottom: 1px solid var(--border-color-3);
+            padding: 8px 12px;
+            font-weight: 500;
+            font-size: 14px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            white-space: nowrap;
+
+        }
+    }
+
+    .invoiceDownload {
+        img {
+            width: 24px;
+            height: 24px;
+            object-fit: cover;
+            display: block;
+        }
+    }
+
+}
+
+
+// Responsive
+
+
+
+@media (max-height: 1399px) {}
+
+
+@media (max-width: 1199px) {}
+
+@media (max-width: 991px) {}
+
+@media (max-width: 768px) {}

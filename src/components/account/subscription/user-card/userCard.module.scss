@@ -1,0 +1,36 @@
+.planBoxCard {
+    background-color: var(--color-bg-2);
+    border-radius: 11px;
+    padding: 12px 8px;
+    width: 100%;
+
+    .planBoxCardHead {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 12px;
+
+        .cardHeadTitle {
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 0px;
+        }
+
+        .cardUserNum {
+            font-weight: 600;
+            font-size: 14px;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 0px;
+        }
+
+
+    }
+
+    .progressBar {
+        background-color: var(--color-bg-white);
+        border-radius: 12px;
+        height: 7px;
+    }
+}

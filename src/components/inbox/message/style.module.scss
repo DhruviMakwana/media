@@ -1,0 +1,150 @@
+.message-module{
+    width: 100%;
+    position: relative;
+     max-height: calc(100dvh - 80px);
+     min-height: calc(100dvh - 80px);
+    height: 100%;
+    display: flex;    
+    
+  .middle-content{
+ 
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    
+  }
+  .message-details {        
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 18px 24px 16px;
+
+    .postBox{
+        padding-bottom: 0;
+     }
+    .message-left {
+        width: 70%;
+        display: block;
+        float: right;
+        padding-bottom: 20px;
+
+        .message-time {
+            font-weight: 400;
+            font-size: 12px;
+            line-height: 140%;
+            color: var(--color-subtitle);
+            margin-bottom: 4px;
+            text-align: left;
+        }
+        .message-card {
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-end;
+
+            .message-bubble {
+                background-color: var(--color-bg-5);
+                padding: 12px;
+                border-radius: 12px;
+                margin-right: 8px;
+
+                // width: 525px;
+                h5 {
+                    color: var(--color-title);
+                    font-weight: 500;
+                    margin-bottom: 0;
+                    font-size: 16px;
+                    line-height: 140%;
+                    text-align: right;
+
+                }
+            }
+
+            .message-avatar {
+                height: 32px;
+                width: 32px;
+                flex-shrink: 0;
+
+                img {
+                    height: 100%;
+                    width: 100%;
+                    border-radius: 4px;
+                }
+            }
+
+        }
+    }
+}
+
+.inbox-btm {
+    padding: 16px 24px 32px;    
+    width: 100%;
+    clear: both;
+
+}
+   
+}
+@media only screen and (max-width: 1399px) {
+    .message-module{
+        .message-details{
+            .message-left{
+                width: 80%;
+            }
+        }
+    }  
+}
+@media only screen and (max-width: 1199px) {
+    .message-module{
+        .message-details{
+            .message-left{
+                width: 100%;
+            }
+        }
+    }  
+}
+@media only screen and (max-width: 991px) {
+.message-module{
+    min-height: calc(100dvh - 161px);
+    max-height: calc(100dvh - 161px);
+}
+}
+@media only screen and (max-width: 767px) {
+      .message-module{
+            .message-details{
+                padding: 16px;
+                .message-left{
+                    width: 100%;
+                    padding-bottom: 16px;
+                }
+            }
+            .inbox-btm{
+                padding: 16px;
+            }
+      }    
+}
+ 
+@media only screen and (max-width: 375px) {
+    .message-module{
+      .message-details{
+        .message-left{
+            .message-time{
+                font-size: 11px;
+            }    
+        }
+      }  
+    }   
+}
+@media only screen and (max-width: 320px) {
+    .message-module{
+      .message-details{
+        .message-left{
+            .message-time{
+                font-size: 10px;
+            }    
+        }
+      }  
+    }   
+}
+
+
+
+

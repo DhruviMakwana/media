@@ -1,0 +1,476 @@
+/* @import "tailwindcss"; */
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono); */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+/* body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+} */
+
+
+/* Commons Start =================================================================================================== */
+
+
+:root {
+  --color-primary: #F63A52;
+  --color-bg-white: #FFFFFF;
+  --color-title: #1E1E1E;
+  --color-subtitle: #6D6D6D;
+  --color-bg-light: #F2F2F2;
+  --shadow-1: 0px 23px 50px 0px #00000008,
+    0px 92px 92px 0px #00000008,
+    0px 206px 124px 0px #00000005,
+    0px 367px 147px 0px #00000000,
+    0px 573px 161px 0px #00000000;
+  --border-color-1: #FDFDFD;
+  --border-color-2: #F6F6F6;
+  --color-text-1: #9A9A9A;
+  --btn-shadow: 0px 0px 5.7px -5px #0000000F;
+  --border-divider: #C7C7C7;
+  --divider-text: #C7C7C7;
+  --input-label: #9A9A9A;
+  --input-color: #1E1E1E;
+  --input-border: #F2F2F2;
+  --chip-bg-color: #00FF9C;
+  --input-bg: #F6F6F6;
+  --input-placeholder: #C7C7C7;
+  --input-border-focus: #b1b1b1;
+  --input-link: #6D6D6D;
+  --input-link-hover: #1E1E1E;
+  --btn-bg: #F63A52;
+  --btn-link-color: #1E1E1E;
+  --btn-color: #FFFFFF;
+  --btn-hover-bg: #db2039;
+  --btn-shadow-hover: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  --card-border: #DDDDDD;
+  --card-title: #303030;
+  --card-dec: #5B5B5B;
+  --marque-title: #69645D;
+  --color-back-btn: #F6F6F6;
+  --color-white: #FFFFFF;
+  --color-bg-1: #FDFDFD;
+  --color-bg-2: #F6F6F6;
+  --color-bg-3: #f0f0f0;
+  --color-bg-4: #FEEBEE;
+  --color-bg-5: #F9EEDE;
+  --shadow-2: 0 0 2px 0 #e0e0e0,
+    0 1px 4px -2px rgba(24, 39, 75, 0.02),
+    0 4px 4px -2px rgba(24, 39, 75, 0.06);
+  --color-text-2: #292D32;
+  --color-text-3: #000000;
+  --color-text-4: #5B5B5B;
+  --color-text-5: #0B2110;
+  --color-text-6: #008C56;
+  --disable-color: #a0a0a0;
+  --disable-border: #e5e5e5;
+  --border-color-3: #DDDDDD;
+  --border-color-4: #eee;
+  --border-color-5: #e3e3e3;
+  --border-color-6: #C7C7C7;
+
+  --faq-bg-color: linear-gradient(0deg, rgba(230, 255, 245, 0.8), rgba(230, 255, 245, 0.8));
+  --bg-yellow-light: #FDFAF5;
+  --black-color: #000;
+  --shadow-3: 0 1px 3px rgba(0, 0, 0, 0.05);
+  --shadow-4: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+  --success-color: #00FF9C;
+  --inbox-status: #393939;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  overscroll-behavior: none;
+}
+
+body {
+  overflow-x: hidden;
+  line-height: 1.4;
+  font-family: "Instrument Sans", sans-serif;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-primary);
+  border-radius: 8px;
+}
+
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg-light);
+}
+
+
+/* Toaster */
+
+
+.notistack-MuiContent {
+  box-shadow: none !important;
+  border-radius: 12px !important;
+  padding: 8px 12px !important;
+}
+
+.notistack-MuiContent-error {
+  background-color: #FEEBEE !important;
+  border: 1px solid #F97B8B !important;
+
+}
+
+.notistack-MuiContent-success {
+  background-color: #E6FFF5 !important;
+  border: 1px solid #E3D9CA !important;
+}
+
+
+.notistack-MuiContent-info {
+  background-color: #FFFFFF !important;
+  border: 1px solid #F9EEDE !important;
+}
+
+.notistack-MuiContent #notistack-snackbar {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.4px;
+  letter-spacing: 0px;
+  text-align: center;
+  color: #1E1E1E;
+
+}
+
+
+
+/* marquee start */
+.marquee-wrapper {
+  background: #2F394C;
+  text-align: center;
+}
+
+.marquee-wrapper .container {
+  overflow: hidden;
+}
+
+.marquee-inner span {
+  float: left;
+  width: 50%;
+}
+
+.marquee-wrapper .marquee-block {
+  --total-marquee-items: 5;
+  height: 150px;
+  width: calc(250px * (var(--total-marquee-items)));
+  overflow: hidden;
+  box-sizing: border-box;
+  position: relative;
+  margin: 20px auto;
+  background: #1B2531;
+  padding: 30px 0;
+}
+
+.marquee-inner {
+  display: block;
+  width: 200%;
+  position: absolute;
+}
+
+.marquee-inner p {
+  font-weight: 800;
+  font-size: 30px;
+  font-family: cursive;
+}
+
+.marquee-inner.to-left {
+  animation: marqueeLeft 25s linear infinite;
+}
+
+.marquee-inner.to-right {
+  animation: marqueeRight 25s linear infinite;
+}
+
+.marquee-item {
+  width: 230px;
+  height: auto;
+  display: inline-block;
+  margin: 0 10px;
+  float: left;
+  transition: all .2s ease-out;
+  background: #00cc00;
+}
+
+@keyframes marqueeLeft {
+  0% {
+    left: 0;
+  }
+
+  100% {
+    left: -100%;
+  }
+}
+
+@keyframes marqueeRight {
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 0;
+  }
+}
+
+/* marquee start */
+
+
+/* Date Picker ================================================= */
+
+
+.react-datepicker-popper {
+  left: 130% !important;
+  z-index: 999 !important;
+  top: -50px !important;
+  border-radius: 16px !important;
+  background-color: var(--color-bg-2) !important;
+  padding: 12px !important;
+  border: 1px solid var(--border-color-6) !important;
+}
+
+.react-datepicker-popper[data-placement^=bottom] .react-datepicker__triangle {
+  display: none !important;
+}
+
+
+.react-datepicker__close-icon {
+  right: -28px !important;
+}
+
+.react-datepicker__close-icon::after {
+
+  background-color: var(--color-subtitle) !important;
+}
+
+.react-datepicker__input-container input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  margin-bottom: 0;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0px;
+  color: var(--color-title);
+  display: flex;
+  align-items: center;
+
+}
+
+.react-datepicker {
+  border-radius: 16px !important;
+  background-color: var(--color-bg-2) !important;
+  padding: 12px !important;
+  border: 1px solid var(--border-color-6) !important;
+}
+
+.react-datepicker__header {
+  background-color: var(--color-bg-2) !important;
+  border: none !important;
+  border-top-right-radius: 16px !important;
+  border-top-left-radius: 16px !important;
+}
+
+.datepickerHeader {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.datepickerSelectYear {
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+  background-color: transparent;
+  width: 100%;
+  font-family: Instrument Sans;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  color: #404040;
+  background-color: #FCC2C9 !important;
+  border-radius: 12px !important;
+  padding: 10px 0px 10px 10px !important;
+  flex: 1;
+  box-shadow: none !important;
+}
+
+.datepickerSelectYear option {
+  background-color: var(--color-bg-white) !important;
+}
+
+
+
+.datepickerSelectMonth {
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+  background-color: transparent;
+  width: 100%;
+  font-family: Instrument Sans;
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: left;
+  vertical-align: middle;
+  color: #404040;
+  background-color: #FCC2C9 !important;
+  border-radius: 12px !important;
+  padding: 10px 0px 10px 10px !important;
+  flex: 1;
+  box-shadow: none !important;
+}
+
+.datepickerSelectMonth option {
+  background-color: var(--color-bg-white) !important;
+}
+
+.react-datepicker__day-name {
+  font-family: Instrument Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: var(--color-title);
+}
+
+.react-datepicker__day-name,
+.react-datepicker__day,
+.react-datepicker__time-name {
+  width: 40px !important;
+  line-height: 40px !important;
+  color: var(--color-title) !important;
+  font-family: Instrument Sans;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+
+}
+
+.react-datepicker__day--in-range {
+  background-color: var(--color-primary) !important;
+  color: var(--color-white) !important;
+  border-radius: 50% !important;
+}
+
+.react-datepicker__day--in-selecting-range:not(.react-datepicker__day--in-range, .react-datepicker__month-text--in-range, .react-datepicker__quarter-text--in-range, .react-datepicker__year-text--in-range) {
+  background-color: var(--color-primary) !important;
+  color: var(--color-white) !important;
+  border: none !important;
+  outline: none !important;
+  border-radius: 50% !important;
+}
+
+.react-datepicker__day--keyboard-selected {
+  background-color: var(--color-primary) !important;
+  color: var(--color-white) !important;
+  border-radius: 50% !important;
+}
+
+.datepickerFooter {
+  display: flex;
+  margin-left: auto;
+  justify-content: end;
+  width: 100%;
+  margin-left: auto;
+  float: left;
+}
+
+.datepicker-btn {
+  padding: 12px 12px;
+  background-color: transparent;
+  border: 0;
+  outline: 0;
+  font-family: Instrument Sans;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: var(--color-primary);
+
+}
+
+.react-datepicker__day--disabled {
+  color: rgba(64, 64, 64, 0.4) !important;
+}
+
+
+@media screen and (max-width: 991px) {
+  .react-datepicker-popper {
+    left: 50px !important;
+    top: 0px !important;
+    width: 290px;
+    padding: 5px 12px !important;
+  }
+
+  .react-datepicker__day-name,
+  .react-datepicker__day,
+  .react-datepicker__time-name {
+    width: 30px !important;
+    line-height: 30px !important;
+    font-size: 15px !important;
+  }
+
+  .datepickerSelectMonth {
+    height: 30px;
+    padding: 5px 10px !important;
+  }
+
+  .datepickerSelectYear {
+    height: 30px;
+    padding: 5px 10px !important;
+  }
+
+  .datepicker-btn {
+    padding: 5px 12px;
+  }
+}

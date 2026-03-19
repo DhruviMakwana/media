@@ -1,0 +1,119 @@
+.GetOnAddCard {
+    background-color: var(--color-bg-4);
+    border-top: 1px solid var(--border-color-3);
+    border-bottom: 1px solid var(--border-color-3);
+
+    .GetOnAddFlex {
+        display: flex;
+        justify-content: space-between;
+
+        .GetOnAddDetails {
+            display: flex;
+            align-items: center;
+
+            img {
+                width: 134px;
+                height: 93px;
+                object-fit: cover;
+            }
+
+            .GetAddTitle {
+                padding-left: 24px;
+                margin: 16px 0;
+
+                h3 {
+                    font-weight: 600;
+                    font-size: 20px;
+                    letter-spacing: -1px;
+                    color: var(--color-title);
+                    margin-bottom: 8px;
+                }
+
+                p {
+                    font-weight: 500;
+                    font-size: 18px;
+                    letter-spacing: 0px;
+                    color: var(--color-subtitle);
+                    margin-bottom: 0;
+                }
+            }
+        }
+
+        .GetOnAddBtn {
+            padding: 16px 24px;
+        }
+    }
+}
+
+// Responsive
+
+@media (max-height: 1399px) {
+    .GetOnAddCard {
+
+        .GetOnAddFlex {
+
+            .GetOnAddDetails {
+
+                img {
+                    width: 134px;
+                    height: 93px;
+                    object-fit: cover;
+                }
+
+                .GetAddTitle {
+                    padding-left: 20px;
+
+                    h3 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+            .GetOnAddBtn {
+                padding: 16px 24px;
+            }
+        }
+    }
+}
+
+
+@media (max-width: 1199px) {}
+
+@media (max-width: 991px) {}
+
+@media (max-width: 768px) {
+    .GetOnAddCard {
+
+        .GetOnAddFlex {
+            flex-direction: column;
+
+            .GetOnAddDetails {
+
+                img {
+                    display: none;
+                }
+
+                .GetAddTitle {
+                    padding-left: 16px;
+                    margin-bottom: 0;
+
+                    h3 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+
+            .GetOnAddBtn {
+                padding: 16px 16px;
+            }
+        }
+    }
+}

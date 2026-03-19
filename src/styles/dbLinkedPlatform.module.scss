@@ -1,0 +1,908 @@
+// Platform empty steps
+
+.platformsEmptyDiv {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    width: 70%;
+    margin: 0 auto;
+
+    &::before {
+        content: "";
+        position: absolute;
+        bottom: 0px;
+        left: 2%;
+        transform-origin: center;
+        width: 100%;
+        height: 100%;
+        background-image: url("/images/account/platform/empty-shape.svg");
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        z-index: -1;
+    }
+
+    .platformsEmptyTitle {
+        max-width: 54%;
+        margin: 0 auto;
+
+        h2 {
+            font-weight: 400;
+            font-size: 28px;
+            text-align: center;
+            color: #000000;
+            margin-bottom: 55px;
+        }
+
+        p {
+            font-weight: 500;
+            font-size: 24px;
+            letter-spacing: 0px;
+            text-align: center;
+            color: #9A9A9A;
+            margin-bottom: 50px;
+        }
+    }
+
+
+    .platformsEmptyCard {
+        height: 100%;
+        box-shadow:
+            0px 23px 51px 0px #0000000A,
+            0px 93px 93px 0px #0000000A,
+            0px 208px 125px 0px #00000005,
+            1px 370px 148px 0px #00000003,
+            1px 579px 162px 0px #00000000;
+        border-radius: 12px;
+        background-color: var(--color-bg-white);
+        border: 1px solid #DDDDDD;
+        padding: 21px;
+        transition: all 0.2s linear;
+        display: block;
+
+        .platformsEmptyCardImg {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 16px;
+
+            img {
+                width: 33px;
+                height: 33px;
+                object-fit: cover;
+            }
+        }
+
+        .platformsEmptyCardText {
+            h3 {
+                font-weight: 500;
+                font-size: 18px;
+                letter-spacing: 0px;
+                text-align: center;
+                color: #9A9A9A;
+                margin-bottom: 0;
+                transition: all 0.2s linear;
+            }
+        }
+
+        &.active {
+            border: 1px solid #F63A52;
+
+            .platformsEmptyCardText {
+                h3 {
+                    font-weight: 600;
+                    color: var(--color-title);
+                    transition: all 0.2s linear;
+                }
+            }
+        }
+
+        &:hover {
+            border: 1px solid #F63A52;
+            transition: all 0.2s linear;
+
+            .platformsEmptyCardText {
+                h3 {
+                    color: var(--color-title);
+                    transition: all 0.2s linear;
+                }
+            }
+        }
+    }
+
+    .btnGroup {
+        display: flex;
+        justify-content: center;
+        margin-top: 110px;
+    }
+}
+
+
+.linkedPlatformsMain {
+    padding: 24px;
+
+
+}
+
+.linkedPlatformsCard {
+    display: block;
+    border-radius: 10px;
+    padding: 16px 12px;
+    border: 1px solid #DDDDDD;
+    background: var(--color-bg-white);
+    margin-bottom: 12px;
+    transition: all 0.2s linear;
+
+    &:hover {
+        box-shadow: var(--shadow-4);
+        transition: all 0.2s linear;
+    }
+
+    &:last-child {
+        margin-bottom: 0;
+    }
+
+    .PlatformsCardFlex {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+
+        .platformCardDetail {
+            display: flex;
+            align-items: center;
+
+            .PlatformCardName {
+                margin-left: 12px;
+
+                h3 {
+                    display: flex;
+                    font-weight: 600;
+                    font-size: 16px;
+                    letter-spacing: 0px;
+                    margin-bottom: 2px;
+                    align-items: center;
+                    color: var(--color-title);
+
+                    .PlatformCardImg {
+                        margin-right: 2px;
+                        width: 25px;
+                        height: 25px;
+                        background: #F2F2F2;
+                        border-radius: 6px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
+                        img {
+                            width: 16px;
+                            height: 16px;
+                        }
+
+                        border: 0.5px solid #C7C7C7;
+                        border-radius: 8px;
+                        padding: 4px 8px;
+                        font-weight: 400;
+                        font-size: 12px;
+                        line-height: 1.4;
+                        letter-spacing: 0px;
+                        color: var(--color-title);
+                        display: block;
+                        text-decoration: none;
+                        display: flex;
+                        align-items: center;
+                        gap: 4px;
+                        cursor: pointer;
+
+                        &:hover {
+                            background-color: #f2f2f2;
+                        }
+
+                    }
+                }
+
+                p {
+                    font-weight: 400;
+                    font-size: 12px;
+                    letter-spacing: 0px;
+                    color: #9A9A9A;
+                    margin-bottom: 0;
+                }
+
+
+            }
+
+            .platformCardAvatar {
+                width: 48px;
+                height: 48px;
+                flex-shrink: 0;
+                border-radius: 50%;
+                object-fit: cover;
+            }
+
+
+        }
+
+        .PlatformCardData {
+            display: flex;
+            align-items: center;
+
+            .PlatformDateMsg {
+                span {
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 1.4;
+                    letter-spacing: 0px;
+                    color: #9A9A9A;
+                }
+
+                p {
+                    font-weight: 500;
+                    font-size: 14px;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    margin-bottom: 0;
+
+                }
+            }
+
+            .PlatformDateMsg {
+                min-width: 108px;
+            }
+
+            .PlatformBtn {
+                margin-left: 13px;
+
+                .PlatformBtnLink {
+                    img {
+                        margin-right: 4px;
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    border: 0.5px solid #C7C7C7;
+                    border-radius: 8px;
+                    padding: 4px 8px;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 1.4;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    display: block;
+                    text-decoration: none;
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+                    cursor: pointer;
+
+                    &:hover {
+                        background-color: #f2f2f2;
+                    }
+
+                }
+            }
+
+        }
+    }
+
+}
+
+.modalCategory {
+    .ChooseColor {
+        border-radius: 12px;
+        background-color: var(--color-bg-2);
+        border: 1px solid var(--input-border);
+        padding: 13px 16px;
+        display: flex;
+        gap: 17px;
+
+        .catColor {
+            // background-color: #5C47DE;
+            background-color: red;
+            border: 2px solid var(--color-bg-white);
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.2s;
+
+            input {
+                display: none;
+            }
+
+            &:has(input:checked) {
+                box-shadow: 0px 6px 19px -1px #00000080;
+                transition: all 0.2s;
+            }
+        }
+    }
+
+    .socialDropdown {
+        padding: 0;
+        height: initial;
+
+        .linkedPlatformsCard {
+            border-radius: 0;
+            border: none;
+            padding: 12px 16px;
+            border-bottom: 1px solid var(--border-color-3);
+        }
+    }
+
+    .SocialAccountShow {
+        border-radius: 12px;
+        background-color: var(--color-bg-2);
+        border: 1px solid var(--input-border);
+        padding: 13px 16px;
+        display: flex;
+        margin-top: 14px;
+
+        .SelectedSocial {
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--border-color-3);
+            border-radius: 50%;
+            position: relative;
+            margin-right: 16px;
+            display: block;
+
+            .socialIcons {
+                position: absolute;
+                bottom: -10px;
+                left: 50%;
+                transform: translateX(-50%);
+
+                img {
+                    width: 15px;
+                    height: 15px;
+                    display: block;
+                    object-fit: cover;
+                }
+            }
+        }
+    }
+
+}
+
+// Category list card
+.categoryListCard {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 16px;
+    border: 1px solid var(--border-color-3);
+    border-radius: 12px;
+    background-color: var(--color-bg-white);
+    box-shadow: var(--shadow-3);
+    width: 100%;
+    margin-bottom: 12px;
+    transition: all 0.2s linear;
+
+    &:hover {
+        box-shadow: var(--shadow-4);
+        transition: all 0.2s linear;
+    }
+
+    &:last-child {
+        margin-bottom: 0;
+    }
+
+    .title {
+        display: flex;
+        align-items: center;
+        margin-bottom: 2px;
+
+        .circle {
+            width: 32px;
+            height: 32px;
+            background-color: #5C47DE;
+            border-radius: 50%;
+        }
+
+        h4 {
+            font-weight: 500;
+            font-size: 18px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 0;
+            margin-left: 12px;
+        }
+    }
+
+    .detailRowGroup {
+        display: flex;
+
+        .detailRow {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-right: 12px;
+
+            .label {
+                display: block;
+                font-weight: 400;
+                font-size: 12px;
+                line-height: 1.4;
+                letter-spacing: 0px;
+                color: var(--color-title);
+                margin-bottom: 0;
+            }
+
+            .collaborators {
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                background: var(--color-bg-2);
+                padding: 4px 8px 4px 18px;
+                border-radius: 8px;
+
+                img {
+                    margin-left: -10px;
+                    width: 24px;
+                    height: 24px;
+                    display: block;
+                    border-radius: 50%;
+                }
+
+                .badge {
+                    background-color: #00FF9C;
+                    width: 24px;
+                    height: 24px;
+                    border-radius: 50%;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 1.4;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin-left: -10px;
+
+                }
+            }
+
+            .accounts {
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                background: var(--color-bg-2);
+                padding: 4px 8px 4px 8px;
+                border-radius: 8px;
+
+                img {
+                    width: 20px;
+                    height: 20px;
+                    display: block;
+                    border-radius: 50%;
+                }
+
+                .badge {
+                    background-color: #00FF9C;
+                    width: 24px;
+                    height: 24px;
+                    border-radius: 50%;
+                    font-weight: 400;
+                    font-size: 12px;
+                    line-height: 1.4;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+
+                }
+
+
+            }
+        }
+    }
+
+
+    .rightSection {
+        display: flex;
+        align-items: center;
+
+        .arrow {
+
+            img {
+                width: 24px;
+                height: 24px;
+                display: block;
+                object-fit: cover;
+            }
+        }
+    }
+
+
+}
+
+
+
+.collaboratorsCard {
+    padding: 16px 12px;
+    border-radius: 10px;
+    background: var(--color-bg-white);
+    border: 1px solid var(--color-bg-light);
+    display: block;
+    position: relative;
+    transition: all 0.2s linear;
+
+    &:hover {
+        box-shadow: var(--shadow-4);
+        transition: all 0.2s linear;
+    }
+
+    .deleteBox {
+        position: absolute;
+        top: 12px;
+        right: 12px;
+
+        img {
+            width: 24px;
+            height: 24px;
+            display: block;
+            object-fit: cover;
+        }
+    }
+
+    .collaboratorsCardDetails {
+        .avatarImg {
+            width: 54px;
+            height: 54px;
+            object-fit: cover;
+            border-radius: 12x;
+            display: block;
+            margin-bottom: 12px;
+        }
+
+        h4 {
+            font-weight: 600;
+            font-size: 16px;
+            letter-spacing: 0px;
+            color: var(--color-title);
+            margin-bottom: 4px;
+        }
+
+        p {
+            font-weight: 400;
+            font-size: 12px;
+            letter-spacing: 0px;
+            color: var(--color-text-1);
+            margin-bottom: 0;
+        }
+    }
+}
+
+
+
+@media (max-width: 1440px) {
+
+    .platformsEmptyDiv {
+
+        .platformsEmptyTitle {
+            max-width: 54%;
+            margin: 0 auto;
+
+            h2 {
+                margin-bottom: 50px;
+            }
+
+            p {
+
+                margin-bottom: 50px;
+            }
+        }
+
+
+        .btnGroup {
+            margin-top: 80px;
+        }
+
+
+    }
+
+
+}
+
+@media (max-width: 1399px) {
+    .platformsEmptyDiv {
+
+        width: 90%;
+
+        .platformsEmptyTitle {
+            max-width: 70%;
+
+            h2 {
+                margin-bottom: 30px;
+                font-size: 22px;
+            }
+
+            p {
+
+                margin-bottom: 40px;
+                font-size: 18px;
+            }
+        }
+
+
+        .platformsEmptyCard {
+            .platformsEmptyCardText {
+                h3 {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .btnGroup {
+            margin-top: 50px;
+        }
+
+
+    }
+}
+
+
+@media (max-width: 1199px) {
+
+    .linkedPlatformsCard {
+
+        .PlatformsCardFlex {
+            flex-wrap: wrap;
+
+            .PlatformCardData {
+
+                .PlatformDateMsg {
+                    min-width: 90px;
+                }
+
+                .PlatformDateMsg {
+                    min-width: 90px;
+                }
+            }
+        }
+
+    }
+
+
+    .platformsEmptyDiv {
+
+        width: 90%;
+
+        .platformsEmptyTitle {
+            max-width: 70%;
+
+            h2 {
+                margin-bottom: 40px;
+                font-size: 22px;
+            }
+
+            p {
+
+                margin-bottom: 30px;
+                font-size: 18px;
+            }
+        }
+
+
+        .platformsEmptyCard {
+            .platformsEmptyCardText {
+                h3 {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .btnGroup {
+            margin-top: 50px;
+        }
+
+
+    }
+
+
+}
+
+@media (max-width: 1024px) {}
+
+
+@media (max-width: 991px) {
+    .platformsEmptyDiv {
+        padding: 24px 16px;
+        width: 95%;
+
+        .platformsEmptyTitle {
+            max-width: 70%;
+
+            h2 {
+                margin-bottom: 40px;
+                font-size: 22px;
+            }
+
+            p {
+
+                margin-bottom: 50px;
+                font-size: 18px;
+            }
+        }
+
+        .platformsEmptyCard {
+            .platformsEmptyCardText {
+                h3 {
+                    font-size: 18px;
+                }
+            }
+        }
+
+        .btnGroup {
+            margin-top: 60px;
+        }
+
+
+    }
+
+    .linkedPlatformsMain {
+        padding: 16px 16px;
+    }
+
+
+}
+
+@media (max-width: 768px) {
+    .platformsEmptyDiv {
+        padding: 24px 16px;
+
+        .platformsEmptyTitle {
+            max-width: 70%;
+
+            h2 {
+                margin-bottom: 30px;
+                font-size: 20px;
+            }
+
+            p {
+
+                margin-bottom: 40px;
+                font-size: 16px;
+            }
+        }
+
+
+        .platformsEmptyCard {
+            .platformsEmptyCardText {
+                h3 {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        .btnGroup {
+            margin-top: 50px;
+        }
+
+
+    }
+
+    .modalCategory {
+        .ChooseColor {
+            gap: 12px;
+
+            .catColor {
+                width: 30px;
+                height: 30px;
+                flex-shrink: 0;
+            }
+        }
+    }
+
+    .categoryListCard {
+        .title {
+            margin-bottom: 10px;
+        }
+
+        .detailRowGroup {
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .rightSection {
+
+            .arrow {
+
+                img {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+        }
+    }
+
+}
+
+@media (max-width: 480px) {
+    .linkedPlatformsMain {
+        padding: 16px 16px;
+
+
+    }
+
+    .linkedPlatformsCard {
+
+        .PlatformsCardFlex {
+            flex-direction: column;
+            align-items: flex-start;
+
+            .PlatformCardData {
+                flex-wrap: wrap;
+                gap: 10px;
+
+                .PlatformDateMsg {
+                    min-width: 100%;
+                }
+
+                .PlatformBtn {
+                    margin-left: 0;
+                }
+            }
+        }
+
+    }
+
+    .platformsEmptyDiv {
+        padding: 24px 16px;
+
+        .platformsEmptyTitle {
+            max-width: 90%;
+
+            h2 {
+                margin-bottom: 30px;
+                font-size: 20px;
+            }
+
+            p {
+
+                margin-bottom: 40px;
+                font-size: 16px;
+            }
+        }
+
+        .platformsEmptyCard {
+            .platformsEmptyCardText {
+                h3 {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        .btnGroup {
+            margin-top: 50px;
+        }
+
+
+    }
+
+    .modalCategory {
+        .ChooseColor {
+            gap: 10px;
+            flex-wrap: wrap;
+
+            .catColor {
+                width: 24px;
+                height: 24px;
+                flex-shrink: 0;
+            }
+        }
+
+        .SocialAccountShow {
+            flex-wrap: wrap;
+            row-gap: 20px;
+        }
+    }
+
+
+
+}
+
+@media (max-width: 375px) {}

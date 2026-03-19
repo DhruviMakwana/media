@@ -1,0 +1,1669 @@
+.authSection {
+    padding: 40px 0px;
+    position: relative;
+
+
+    .authShapeTop {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: -1;
+
+        img {
+            width: 394px;
+            height: 446px;
+
+        }
+
+    }
+
+    .authShapeBottom {
+        position: fixed;
+        bottom: -20px;
+        right: 0px;
+        z-index: -1;
+
+        img {
+            width: 1040px;
+            height: 1024px;
+
+        }
+
+    }
+
+    .authBox {
+        background-color: var(--color-bg-white);
+        border-radius: 20px;
+        padding: 32px 24px 48px 24px;
+        box-shadow: var(--shadow-1);
+        max-width: 515px;
+        border: 1px solid var(--border-color-1);
+
+
+        .authLogo {
+            display: block;
+            margin-bottom: 16px;
+
+            img {
+                max-width: 98px;
+                height: auto;
+                margin: 0 auto;
+                display: block;
+            }
+        }
+
+        .authTitle {
+            max-width: 98%;
+            margin: 0 auto 16px auto;
+
+            h2 {
+                font-weight: 700;
+                font-size: 28px;
+                letter-spacing: -1px;
+                text-align: center;
+                color: var(--color-title);
+                margin-bottom: 8px;
+
+            }
+
+            p {
+                font-weight: 500;
+                font-size: 16px;
+                letter-spacing: 0px;
+                text-align: center;
+                color: var(--color-subtitle);
+                margin-bottom: 0;
+
+            }
+        }
+
+        .continueBox {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            justify-content: space-between;
+            background-color: var(--color-bg-light);
+            border-radius: 12px;
+            padding: 8px 16px;
+            border: 1px solid var(--border-color-2);
+            margin-bottom: 30px;
+
+            p {
+                font-weight: 500;
+                font-size: 16px;
+                letter-spacing: 0px;
+                color: var(--color-text-1);
+                margin-bottom: 0;
+
+            }
+
+            .googleBtn {
+                background-color: var(--color-bg-white);
+                min-width: 163px;
+                box-shadow: var(--btn-shadow);
+                border: none;
+                outline: none;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border-radius: 12px;
+                padding: 10px 10px;
+
+                span {
+                    margin-left: 12px;
+                    font-weight: 400;
+                    font-size: 16px;
+                    letter-spacing: -1px;
+                    font-family: "Poppins", sans-serif;
+                    display: inline-block;
+                    color: var(--color-title);
+                }
+
+                img {
+                    width: 20px;
+                    height: 20px;
+                    display: block;
+                }
+
+                &:active,
+                &:hover,
+                &:focus {
+                    background-color: var(--color-bg-white);
+                    border-color: transparent;
+                    box-shadow: var(--btn-shadow-hover);
+                    transition: all 0.3s linear;
+                }
+            }
+        }
+
+        .authDivider {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 24px;
+
+
+            .dividerLine {
+                color: var(--divider-text);
+                font-family: "Poppins", sans-serif;
+                font-weight: 400;
+                font-size: 16px;
+                letter-spacing: 0px;
+                margin-bottom: 0;
+                position: relative;
+                width: 100%;
+                text-align: center;
+                text-transform: uppercase;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    left: 0;
+                    width: 44%;
+                    height: 1px;
+                    background-color: var(--border-divider);
+                    transform: translateY(-50%);
+                }
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 50%;
+                    right: 0;
+                    width: 44%;
+                    height: 1px;
+                    background-color: var(--border-divider);
+                    transform: translateY(-50%);
+                }
+            }
+        }
+
+        .authForm {
+            max-height: 100%;
+            min-height: 350px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+
+            &.authFormFP {
+                min-height: 420px;
+                margin-top: 32px;
+            }
+
+
+
+            .authBtnGroup {
+                display: flex;
+                justify-content: flex-end;
+                margin-top: 48px;
+
+                .forgotPasswordLink {
+                    font-weight: 500;
+                    font-size: 16px;
+                    letter-spacing: 0px;
+                    color: var(--input-link);
+                    text-align: left;
+                    margin-right: auto;
+                    padding: 0;
+                    text-decoration: none;
+                    line-height: 1.4;
+                    display: flex;
+                    align-items: center;
+
+                    &.resendLink {
+                        color: var(--color-text-1);
+                        min-width: initial;
+
+                    }
+
+
+                    &:hover {
+                        text-decoration: underline;
+                        color: var(--input-link-hover);
+                    }
+                }
+
+                .resendTimer {
+                    margin-left: 10px;
+                    display: inline-block;
+                    color: var(--color-text-1);
+
+                }
+            }
+        }
+    }
+
+    .joinBox {
+        background-color: var(--color-bg-white);
+        border-radius: 16px;
+        padding: 16px 24px;
+        max-width: 515px;
+        width: 100%;
+        margin: 36px 0 0 0;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px;
+
+        p {
+            font-weight: 500;
+            font-size: 16px;
+            letter-spacing: 0px;
+            color: var(--input-link);
+            margin: 0;
+
+
+        }
+
+    }
+
+    .reviewCard {
+        background-color: var(--color-bg-white);
+        border-radius: 24px;
+        padding: 32px 24px;
+        border: 1px solid var(--card-border);
+        max-width: 552px;
+
+        .reviewStar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+
+            img {
+                width: 32px;
+                height: 32px;
+                margin-right: 11px;
+                display: inline-block;
+            }
+        }
+
+        .reviewTitle {
+            font-weight: 600;
+            font-size: 18px;
+            letter-spacing: 0;
+            margin-bottom: 12px;
+            color: var(--card-title);
+            letter-spacing: -1px;
+        }
+
+        .reviewDec {
+            font-weight: 400;
+            font-size: 18px;
+            letter-spacing: 0;
+            color: var(--card-dec);
+        }
+
+        .reviewDetails {
+            display: flex;
+            align-items: center;
+
+            img {
+                width: 58px;
+                height: 58px;
+                border-radius: 12px;
+                flex-shrink: 0;
+            }
+
+            .reviewName {
+                margin-left: 16px;
+
+                p {
+                    font-weight: 600;
+                    font-size: 16px;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    margin-bottom: 4px;
+                }
+
+                span {
+                    font-weight: 400;
+                    font-size: 16px;
+                    letter-spacing: 0px;
+                    color: var(--color-text-1);
+                }
+            }
+        }
+    }
+
+
+    .otpGroup {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+        gap: 24px;
+        flex-wrap: wrap;
+
+        .otpInput {
+            width: 80px;
+            height: 80px;
+            border-radius: 16px;
+            text-align: center;
+            border: 1px solid var(--input-border);
+            background: var(--input-bg);
+            outline: none;
+            font-weight: 700;
+            font-size: 24px;
+            line-height: 1.4;
+            letter-spacing: -1px;
+            text-align: center;
+            color: var(--input-color);
+
+            &:focus {
+                border: 1px solid var(--input-border-focus);
+                box-shadow: none;
+            }
+
+        }
+    }
+
+    .authLeft {
+        position: relative;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        padding-top: 120px;
+        align-items: center;
+    }
+
+    .authRight {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: end;
+        height: 100%;
+
+        .authBox {
+            height: 100%;
+        }
+
+        .forgotPasswordOtAuth {
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            justify-content: center;
+
+            .authTitle {
+                max-width: 74%;
+            }
+        }
+    }
+
+    // back to login btn
+
+    .backToLogin {
+        padding-bottom: 32px;
+
+        .backBtn {
+            min-width: 121px;
+            padding: 5px 8px;
+            font-weight: 400;
+            font-size: 14px;
+            line-height: 1.4;
+            letter-spacing: 0px;
+            color: var(--card-dec);
+            border-radius: 16px;
+            text-decoration: none;
+            transition: all 0.2s linear;
+
+            &:hover {
+                color: var(--color-title);
+                transition: all 0.2s linear;
+
+            }
+
+            img {
+                margin-right: 2px;
+                width: 12px;
+                height: 12px;
+                transition: all 0.2s linear;
+                margin-bottom: 3px;
+                display: inline-block;
+            }
+        }
+
+
+
+    }
+
+}
+
+// marque
+
+.marqueeBrand {
+    overflow: hidden;
+    width: 700px;
+    color: var(--color-bg-white);
+    margin-top: 100px;
+
+
+    .marqueeTitle {
+        font-weight: 600;
+        font-size: 20px;
+        letter-spacing: 0px;
+        text-align: center;
+        color: var(--marque-title);
+        margin-bottom: 32px;
+    }
+
+    .marquee {
+        display: flex;
+        position: relative;
+
+        &::before {
+            content: '';
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 216px;
+            height: 70px;
+            position: absolute;
+            top: -15px;
+            left: 0;
+            z-index: 999;
+            background-image: url("/images/marque-shape-l.png");
+
+        }
+
+        &::after {
+            content: '';
+            background-repeat: no-repeat;
+            background-size: cover;
+            width: 136px;
+            height: 70px;
+            position: absolute;
+            top: -15px;
+            right: 0;
+            z-index: 999;
+            background-image: url("/images/marque-shape-r.png");
+        }
+
+        .marqueeItem {
+            display: flex;
+            flex-direction: column;
+            padding-right: 48px;
+            white-space: nowrap;
+            justify-content: center;
+            align-items: center;
+
+
+            img {
+                width: 24px;
+                height: 24px;
+                transition: opacity 0.3s ease;
+                opacity: 0.3;
+            }
+
+            span {
+                color: var(--color-subtitle);
+                font-size: 14px;
+                font-weight: 400;
+                letter-spacing: 0px;
+                display: inline-block;
+                margin-top: 8px;
+            }
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0%);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .track {
+            display: flex;
+            animation: scroll 20s linear infinite;
+        }
+
+    }
+
+}
+
+.authColLeft {
+    position: sticky;
+    top: 64px;
+    height: 100%;
+}
+
+// Responsive Breakpoints ==============================
+
+
+@media screen and (min-width: 1440px) and (max-width: 1600px) and (min-height: 800px) and (max-height: 900px) {
+    .authSection {
+        padding: 40px 0 !important;
+
+        .authBox {
+            padding: 25px;
+
+            .authForm {
+                min-height: 250px;
+
+                .authBtnGroup {
+                    margin-top: 30px;
+                }
+            }
+
+            .authLogo {
+                img {
+                    max-width: 80px;
+                    height: auto;
+                    margin: 0 auto;
+                    display: block;
+                }
+            }
+        }
+
+        .joinBox {
+            margin: 20px 0 0 0;
+        }
+
+        .marqueeBrand {
+            margin-top: 80px !important;
+        }
+    }
+
+
+}
+
+@media (min-width: 1439px) {
+    .authSection {
+        .authSectionContainer {
+            max-width: 1240px;
+        }
+    }
+}
+
+@media (max-width: 1440px) {
+    .authSection {
+        padding: 64px 0px;
+
+        .authShapeBottom {
+            bottom: -20px;
+
+            img {
+                width: 500px;
+                height: 1024px;
+
+            }
+
+        }
+
+        .authShapeTop {
+
+            img {
+                width: 195px;
+                height: 225px;
+
+            }
+        }
+
+        .authLeft {
+            padding-top: 100px;
+        }
+
+        .marqueeBrand {
+            margin-top: 140px;
+        }
+    }
+
+
+}
+
+@media (max-width: 1399px) {
+    .authSection {
+        padding: 40px 0px;
+
+        .authLeft {
+            padding-top: 50px;
+        }
+
+        .authBox {
+            padding: 20px;
+
+
+            .authDivider {
+                margin-bottom: 20px;
+            }
+
+            .continueBox {
+                margin-bottom: 20px;
+            }
+
+            .authForm {
+                min-height: 260px;
+
+                &.authFormFP {
+                    min-height: 350px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 30px;
+                }
+            }
+
+            .authLogo {
+                img {
+                    max-width: 80px;
+                    height: auto;
+                    margin: 0 auto;
+                    display: block;
+                }
+            }
+        }
+
+        .joinBox {
+            margin: 20px 0 0 0;
+        }
+
+        .marqueeBrand {
+            margin-top: 80px;
+        }
+
+    }
+}
+
+@media (max-width: 1200px) {
+    .authSection {
+        padding: 40px 0;
+
+        .authShapeBottom {
+            bottom: 20px;
+
+            img {
+                width: 350px;
+                height: 800px;
+            }
+        }
+
+
+        .authLeft {
+            padding-top: 80px;
+        }
+
+
+        .authBox {
+            padding: 25px;
+            width: 100%;
+
+
+            .authLogo {
+                margin-bottom: 16px;
+
+                img {
+                    max-width: 80px;
+                }
+            }
+
+            .authTitle {
+
+                h2 {
+                    font-size: 26px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+
+            .continueBox {
+                margin-bottom: 30px;
+
+                p {
+                    font-size: 16px;
+                }
+
+                .googleBtn {
+                    padding: 8px 8px;
+                    font-size: 15px;
+                    min-width: 140px;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+
+                    span {
+                        margin-left: 8px;
+                    }
+                }
+            }
+
+            .authDivider {
+                margin-bottom: 24px;
+
+                .dividerLine {
+                    font-size: 15px;
+                }
+            }
+
+            .authForm {
+                min-height: 250px;
+
+                &.authFormFP {
+                    min-height: 300px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 30px;
+
+                    .forgotPasswordLink {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+
+        .joinBox {
+            padding: 15px 20px;
+            margin-top: 20px;
+
+            p {
+                font-size: 15px;
+            }
+
+        }
+
+        .reviewCard {
+            padding: 20px;
+
+            .reviewStar {
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+
+            .reviewTitle {
+                font-size: 16px;
+            }
+
+            .reviewDec {
+                font-size: 16px;
+            }
+
+            .reviewDetails {
+                .reviewName {
+                    p {
+                        font-size: 15px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .marqueeBrand {
+            margin-top: 100px;
+            width: 100%;
+
+            .marqueeTitle {
+                font-size: 18px;
+                margin-bottom: 30px;
+            }
+
+            .marquee {
+
+
+                &::before {
+
+                    width: 10px;
+                    height: 70px;
+                    top: -15px;
+                    left: 0;
+                }
+
+                &::after {
+
+                    width: 100px;
+                    height: 70px;
+                    top: -15px;
+                    right: 0;
+
+                }
+
+                .marqueeItem {
+                    padding-right: 20px;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    span {
+                        font-size: 14px;
+
+
+                    }
+                }
+
+            }
+        }
+
+        .otpGroup {
+            gap: 20px;
+
+            .otpInput {
+                width: 60px;
+                height: 60px;
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+@media (max-width: 1024px) {
+    .authSection {
+        padding: 50px 0;
+
+
+        .authLeft {
+            padding-top: 90px;
+        }
+
+
+        .authBox {
+            padding: 20px;
+
+
+            .authLogo {
+                margin-bottom: 16px;
+
+                img {
+                    max-width: 80px;
+                }
+            }
+
+            .authTitle {
+                h2 {
+                    font-size: 26px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+
+            .continueBox {
+                margin-bottom: 20px;
+
+                p {
+                    font-size: 16px;
+                }
+
+                .googleBtn {
+                    padding: 8px 8px;
+                    font-size: 15px;
+                    min-width: 120px;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+
+                    span {
+                        margin-left: 8px;
+                    }
+                }
+            }
+
+            .authDivider {
+                margin-bottom: 20px;
+
+                .dividerLine {
+                    font-size: 15px;
+                }
+            }
+
+            .authForm {
+                min-height: 260px;
+
+                &.authFormFP {
+                    min-height: 330px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 20px;
+
+                    .forgotPasswordLink {
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+
+        .joinBox {
+            padding: 15px 20px;
+            margin-top: 20px;
+
+            p {
+                font-size: 15px;
+            }
+
+        }
+
+        .reviewCard {
+            padding: 20px;
+
+            .reviewStar {
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+
+            .reviewTitle {
+                font-size: 16px;
+            }
+
+            .reviewDec {
+                font-size: 16px;
+            }
+
+            .reviewDetails {
+                .reviewName {
+                    p {
+                        font-size: 15px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .marqueeBrand {
+            margin-top: 80px;
+            width: 100%;
+
+            .marqueeTitle {
+                font-size: 18px;
+                margin-bottom: 30px;
+            }
+
+            .marquee {
+
+
+                &::before {
+
+                    width: 10px;
+                    height: 70px;
+                    top: -15px;
+                    left: 0;
+                }
+
+                &::after {
+
+                    width: 100px;
+                    height: 70px;
+                    top: -15px;
+                    right: 0;
+
+                }
+
+                .marqueeItem {
+                    padding-right: 20px;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    span {
+                        font-size: 14px;
+
+
+                    }
+                }
+
+            }
+        }
+
+        .otpGroup {
+            gap: 20px;
+
+            .otpInput {
+                width: 60px;
+                height: 60px;
+                font-size: 20px;
+            }
+        }
+    }
+}
+
+
+@media (max-width: 991px) {
+    .authColLeft {
+        position: initial;
+        order: 2;
+    }
+
+    .authSection {
+        padding: 50px 0;
+
+
+        .authLeft {
+            padding-top: 50px;
+        }
+
+        .authRight {
+            align-items: center;
+        }
+
+
+        .authBox {
+            padding: 20px;
+            width: 100%;
+            max-width: 515px;
+
+
+            .authLogo {
+                margin-bottom: 16px;
+
+                img {
+                    max-width: 80px;
+                }
+            }
+
+            .authTitle {
+                max-width: 80%;
+
+                h2 {
+                    font-size: 24px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+
+            .continueBox {
+                margin-bottom: 20px;
+
+                p {
+                    font-size: 16px;
+                }
+
+                .googleBtn {
+                    padding: 8px 8px;
+                    font-size: 15px;
+                    min-width: 120px;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+
+                    span {
+                        margin-left: 8px;
+                    }
+                }
+            }
+
+            .authDivider {
+                margin-bottom: 20px;
+
+                .dividerLine {
+                    font-size: 15px;
+                }
+            }
+
+            .authForm {
+                min-height: 220px;
+
+                &.authFormFP {
+                    min-height: 220px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 20px;
+
+                    .forgotPasswordLink {
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+
+        .joinBox {
+            padding: 15px 20px;
+            width: 100%;
+            max-width: 515px;
+            margin-top: 20px;
+
+            p {
+                font-size: 15px;
+            }
+
+        }
+
+        .reviewCard {
+            padding: 20px;
+            width: 100%;
+            max-width: 515px;
+
+            .reviewStar {
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+
+            .reviewTitle {
+                font-size: 16px;
+            }
+
+            .reviewDec {
+                font-size: 16px;
+            }
+
+            .reviewDetails {
+                .reviewName {
+                    p {
+                        font-size: 15px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .marqueeBrand {
+            margin: 50px auto 0 auto;
+            width: 85%;
+
+            .marqueeTitle {
+                font-size: 18px;
+                margin-bottom: 30px;
+            }
+
+            .marquee {
+
+
+                &::before {
+
+                    width: 10px;
+                    height: 70px;
+                    top: -15px;
+                    left: 0;
+                }
+
+                &::after {
+
+                    width: 100px;
+                    height: 70px;
+                    top: -15px;
+                    right: 0;
+
+                }
+
+                .marqueeItem {
+                    padding-right: 20px;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    span {
+                        font-size: 14px;
+
+
+                    }
+                }
+
+            }
+        }
+
+        .otpGroup {
+            gap: 20px;
+
+            .otpInput {
+                width: 70px;
+                height: 70px;
+                font-size: 20px;
+            }
+        }
+
+        .authRight {
+
+            .forgotPasswordOtAuth {
+
+                .authTitle {
+                    max-width: 98%;
+                }
+            }
+        }
+    }
+
+}
+
+
+@media (max-width: 768px) {
+    .authSection {
+        padding: 50px 0;
+
+        .authLeft {
+            padding-top: 50px;
+        }
+
+
+        .authBox {
+            padding: 20px;
+            max-width: 90%;
+
+
+
+            .authLogo {
+                margin-bottom: 16px;
+
+                img {
+                    max-width: 70px;
+                }
+            }
+
+            .authTitle {
+                max-width: 80%;
+
+                h2 {
+                    font-size: 24px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+
+            .continueBox {
+                margin-bottom: 20px;
+
+                p {
+                    font-size: 16px;
+                }
+
+                .googleBtn {
+                    padding: 8px 8px;
+                    font-size: 15px;
+                    min-width: 120px;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+
+                    span {
+                        margin-left: 8px;
+                    }
+                }
+            }
+
+            .authDivider {
+                margin-bottom: 20px;
+
+                .dividerLine {
+                    font-size: 15px;
+                }
+            }
+
+            .authForm {
+                min-height: 200px;
+
+                &.authFormFP {
+                    min-height: 200px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 20px;
+
+                    .forgotPasswordLink {
+                        font-size: 15px;
+                    }
+                }
+            }
+        }
+
+        .joinBox {
+            padding: 15px 20px;
+            max-width: 90%;
+            margin-top: 20px;
+
+            p {
+                font-size: 15px;
+            }
+
+        }
+
+        .reviewCard {
+            padding: 20px;
+            max-width: 90%;
+
+            .reviewStar {
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+
+            .reviewTitle {
+                font-size: 16px;
+            }
+
+            .reviewDec {
+                font-size: 16px;
+            }
+
+            .reviewDetails {
+                .reviewName {
+                    p {
+                        font-size: 15px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .marqueeBrand {
+            margin-top: 50px;
+            width: 100%;
+
+            .marqueeTitle {
+                font-size: 18px;
+                margin-bottom: 30px;
+            }
+
+            .marquee {
+
+
+                &::before {
+
+                    width: 10px;
+                    height: 70px;
+                    top: -15px;
+                    left: 0;
+                }
+
+                &::after {
+
+                    width: 100px;
+                    height: 70px;
+                    top: -15px;
+                    right: 0;
+
+                }
+
+                .marqueeItem {
+                    padding-right: 20px;
+
+                    img {
+                        width: 24px;
+                        height: 24px;
+                    }
+
+                    span {
+                        font-size: 14px;
+
+
+                    }
+                }
+
+            }
+        }
+
+        .otpGroup {
+            gap: 20px;
+
+            .otpInput {
+                width: 70px;
+                height: 70px;
+                font-size: 18px;
+            }
+        }
+
+        .authRight {
+
+            .forgotPasswordOtAuth {
+
+                .authTitle {
+                    max-width: 98%;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .authSection {
+        padding: 50px 0;
+
+        .authShapeTop {
+            z-index: -1;
+
+            img {
+                width: 160px;
+                height: 160px;
+            }
+        }
+
+        .authShapeBottom {
+
+            bottom: initial;
+            bottom: 300px;
+
+            img {
+                width: 250px;
+                height: 500px;
+            }
+        }
+
+
+        .authLeft {
+            padding-top: 40px;
+        }
+
+
+        .authBox {
+            padding: 15px;
+            max-width: 100%;
+
+
+
+            .authLogo {
+                margin-bottom: 16px;
+
+                img {
+                    max-width: 70px;
+                }
+            }
+
+            .authTitle {
+                max-width: 100%;
+
+                h2 {
+                    font-size: 22px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+
+            .continueBox {
+                margin-bottom: 20px;
+
+                p {
+                    font-size: 14px;
+                }
+
+                .googleBtn {
+                    padding: 5px 5px;
+                    font-size: 14px;
+                    min-width: 100px;
+
+                    img {
+                        width: 18px;
+                        height: 18px;
+                    }
+
+                    span {
+                        margin-left: 8px;
+                    }
+                }
+            }
+
+            .authDivider {
+                margin-bottom: 20px;
+
+                .dividerLine {
+                    font-size: 14px;
+                }
+            }
+
+            .authForm {
+                min-height: 140px;
+
+                &.authFormFP {
+                    min-height: 140px;
+                }
+
+                .authBtnGroup {
+                    margin-top: 20px;
+
+                    .forgotPasswordLink {
+                        font-size: 14px;
+
+                        &.resendLink {
+
+                            span {
+                                margin-left: 5px;
+                                font-size: 14px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        .joinBox {
+            padding: 15px;
+            max-width: 100%;
+            margin-top: 20px;
+
+            p {
+                font-size: 14px;
+            }
+
+        }
+
+        .reviewCard {
+            padding: 20px;
+            max-width: 100%;
+
+            .reviewStar {
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+
+            .reviewTitle {
+                font-size: 16px;
+            }
+
+            .reviewDec {
+                font-size: 16px;
+            }
+
+            .reviewDetails {
+                .reviewName {
+                    p {
+                        font-size: 15px;
+                    }
+
+                    span {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        .marqueeBrand {
+            margin-top: 40px;
+            width: 100%;
+
+            .marqueeTitle {
+                font-size: 16px;
+                margin-bottom: 20px;
+            }
+
+            .marquee {
+
+
+                &::before {
+
+                    width: 10px;
+                    height: 70px;
+                    top: -15px;
+                    left: 0;
+                }
+
+                &::after {
+
+                    width: 100px;
+                    height: 70px;
+                    top: -15px;
+                    right: 0;
+
+                }
+
+                .marqueeItem {
+                    padding-right: 20px;
+
+                    img {
+                        width: 22px;
+                        height: 22px;
+                    }
+
+                    span {
+                        font-size: 14px;
+
+
+                    }
+                }
+
+            }
+        }
+
+        .otpGroup {
+            gap: 14px;
+
+            .otpInput {
+                width: 50px;
+                height: 50px;
+                font-size: 16px;
+            }
+        }
+
+        .authRight {
+
+            .forgotPasswordOtAuth {
+
+                .authTitle {
+                    max-width: 100%;
+                }
+            }
+        }
+    }
+
+
+
+}

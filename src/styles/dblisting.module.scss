@@ -1,0 +1,204 @@
+.listing-section {
+    padding: 16px 24px;
+
+    .listing-top-card {
+        padding: 11px 24px;
+        background-color: var(--color-bg-2);
+        border: 1px solid var(--input-border);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        .card-left {
+            display: flex;
+            align-items: center;
+
+            .card-img {
+                flex-shrink: 0;
+                margin-right: 28px;
+                height: 118px;
+                width: 203px;
+
+                img {
+                    height: 100%;
+                    width: 100%;
+                }
+            }
+
+            .card-content {
+                h3 {
+                    color: var(--color-title);
+                    font-weight: 700;
+                    font-size: 24px;
+                    line-height: 140%;
+                    letter-spacing: -1px;
+                    margin-bottom: 8px;
+                }
+
+                p {
+                    color: var(--color-text-1);
+                    font-weight: 500;
+                    font-size: 14px;
+                    line-height: 140%;
+                    margin-bottom: 0;
+                }
+            }
+        }
+
+        .card-right {
+            .invite-btn {
+                min-width: 168px;
+                padding: 10px 10px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
+        }
+    }
+}
+
+@media only screen and (max-width: 1399px) {
+    .listing-section {
+        .listing-top-card {
+            // flex-direction: column;
+            .card-left {
+                padding-right: 10px;
+
+                .card-img {
+                    flex-shrink: 0;
+                    margin-right: 18px;
+                    height: 110px;
+                    width: 170px;
+                }
+
+                .card-content {
+                    h3 {
+                        font-size: 22px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+
+            }
+
+            .card-right {
+                .invite-btn {
+
+                    padding: 8px 10px;
+                }
+            }
+
+        }
+    }
+
+}
+
+@media only screen and (max-width: 1199px) {
+    .listing-section {
+        .listing-top-card {
+            justify-content: start;
+            align-items: start;
+            flex-direction: column;
+            .card-left {
+                // flex-direction: column;
+                // align-items: start;
+                .card-img {
+                    flex-shrink: 0;
+                    // margin-right: 0;
+                    margin-bottom: 10px;
+                    height: 100px;
+                    width: 150px;
+                }
+
+                .card-content {
+                    h3 {
+                        font-size: 20px;
+                    }
+
+                    p {                        
+                        line-height: normal;
+                    }
+                }
+
+            }
+
+            .card-right {
+                margin-top: 15px;
+                .invite-btn {
+
+                    padding: 8px 10px;
+                }
+            }
+
+        }
+    }
+
+}
+@media only screen and (max-width: 767px) {
+.listing-section {
+    padding: 12px 16px;
+    .listing-top-card {
+        padding: 12px 16px;
+        .card-left {
+            flex-direction: column;
+            align-items: start;
+            .card-img {
+                flex-shrink: 0;
+                margin-right: 0;
+                margin-bottom: 10px;
+                height: 100px;
+                width: 160px;
+            }
+
+            .card-content {
+                h3 {
+                    font-size: 18px;
+                    margin-bottom: 5px;
+                }
+
+                p {                        
+                    line-height: normal;
+                }
+            }
+
+        }
+
+        .card-right {
+            margin-top: 15px;
+            .invite-btn {
+
+                padding: 8px 10px;
+            }
+        }
+
+    }
+}
+
+}
+@media only screen and (max-width: 575px) {
+    .listing-section{
+        .listing-top-card{
+            align-items: center;
+            .card-left{
+                align-items: center;
+                .card-content{
+                    text-align: center;
+                }
+            }
+            .card-right{
+                .invite-btn{
+                    min-width: 150px;
+                    font-size: 15px;
+                    img{
+                        height: 18px;
+                        width: 18px;
+                    }
+                }
+            }
+        }
+    }   
+}

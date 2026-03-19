@@ -1,0 +1,111 @@
+.inboxHeader {
+    height: 80px;
+    border-bottom: 1px solid var(--card-border);
+    padding: 24px;
+    display: flex;
+    align-items: center;
+
+    .inboxHeaderGroup {
+        display: flex;
+        align-items: center;
+
+        .inboxHeaderImg {
+            flex-shrink: 0;
+
+            img {
+                width: 55px;
+                height: 55px;
+                display: block;
+                border-radius: 12px;
+            }
+
+        }
+
+        .inboxHeadText {
+            padding-left: 12px;
+
+            h3 {
+                font-weight: 600;
+                font-size: 18px;
+                letter-spacing: 0px;
+                color: var(--color-title);
+                margin-bottom: 0;
+                margin-bottom: 4px;
+            }
+        }
+
+
+
+    }
+
+    .inboxHeaderLink {
+        display: flex;
+        align-items: flex-start;
+
+        .inboxHeaderArrow {
+            display: none;
+            margin-right: 8px;
+
+            .arrowImg {
+                width: 24px;
+                height: 24px;
+                display: block;
+            }
+        }
+    }
+
+
+}
+
+
+
+// Responsive
+
+
+@media screen and (max-width: 991px) {
+    .inboxHeader {
+        .inboxHeaderLink {
+            .inboxHeaderArrow {
+                display: block;
+
+
+                .arrowImg {
+                    width: 24px;
+                    height: 24px;
+                    display: block;
+                }
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    .inboxHeader {
+        height: 80px;
+        padding: 16px;
+
+        .inboxHeaderGroup {
+
+            .inboxHeaderImg {
+                img {
+                    width: 40px;
+                    height: 40px;
+                }
+            }
+
+            .inboxHeadText {
+                padding-left: 10px;
+
+                h3 {
+                    font-size: 16px;
+                }
+            }
+
+
+
+        }
+
+
+    }
+}

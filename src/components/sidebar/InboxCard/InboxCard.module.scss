@@ -1,0 +1,157 @@
+    .inboxSidebarCard {
+        padding: 12px;
+        border-bottom: 1px solid var(--border-color-3);
+        display: block;
+        text-decoration: none;
+        position: relative;
+        border-radius: 0;
+
+
+        &:last-child {
+            margin-bottom: 0;
+        }
+
+        &.active {
+            border: 1px solid var(--color-primary);
+            transition: all 0.2s linear;
+            background-color: var(--color-bg-4);
+            border-radius: 12px;
+            margin: 4px;
+
+            .inboxSidebarCardTitle {
+                .inboxSidebarCardName {
+                    background-color: var(--color-bg-white);
+                }
+            }
+        }
+
+        .inboxSidebarCardTitle {
+            display: flex;
+            margin-bottom: 16px;
+            justify-content: space-between;
+
+
+
+
+            .rightBox {
+                display: flex;
+                align-items: center;
+
+                .activeDot {
+                    width: 8px;
+                    height: 8px;
+                    background: var(--color-primary);
+                    border-radius: 50%;
+                }
+
+                .messageBox {
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    padding: 2px 8px;
+                    border-radius: 12px;
+                    margin-left: 12px;
+                    width: 32px;
+                    height: 24px;
+
+                    &.message {
+                        background-color: var(--chip-bg-color);
+                    }
+
+                    &.notification {
+                        background-color: #F9EEDE;
+                    }
+
+                    &.send {
+                        background-color: var(--color-primary);
+                    }
+
+                    img {
+                        width: 16px;
+                        height: 16px;
+                        object-fit: cover;
+                    }
+                }
+
+            }
+
+
+        }
+
+        .postComment {
+
+            .postCommentGroup {
+                display: flex;
+                margin-bottom: 6px;
+
+                img {
+                    width: 22px;
+                    height: 22px;
+                    display: block;
+                    object-fit: cover;
+                }
+
+                .postCommentHead {
+                    font-weight: 500;
+                    padding-left: 6px;
+                    font-size: 14px;
+                    letter-spacing: 0px;
+                    color: var(--color-title);
+                    margin-bottom: 0;
+                }
+            }
+
+            .postCommentText {
+                font-weight: 500;
+                font-size: 14px;
+                letter-spacing: 0px;
+                color: var(--color-title);
+                margin-bottom: 16px;
+            }
+        }
+
+
+        .inboxSentiment {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+
+            .cardTime {
+                margin-left: auto;
+                font-weight: 400;
+                font-size: 10px;
+                line-height: 1.4;
+                letter-spacing: 0px;
+                text-align: right;
+                color: var(--color-text-1);
+            }
+        }
+    }
+
+    .inboxSidebarCardName {
+        display: flex;
+        padding: 2px 8px;
+        background-color: var(--color-bg-2);
+        border: 1px solid var(--border-color-3);
+        border-radius: 12px;
+        align-items: center;
+        width: fit-content;
+
+        img {
+            width: 14px;
+            height: 14px;
+            display: block;
+            object-fit: cover;
+        }
+
+        h6 {
+            font-weight: 400;
+            font-size: 13px;
+            letter-spacing: 0px;
+            color: var(--color-subtitle);
+            margin-left: 2px;
+            margin-bottom: 0;
+        }
+    }

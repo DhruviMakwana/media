@@ -1,0 +1,267 @@
+.btm-search-box {
+    // margin: 24px;
+    border: 1px solid var(--color-primary);
+    border-radius: 12px;
+    width: 100%;
+    height: max-content;
+    background-color: var(--color-bg-white);
+    box-shadow:
+        0px 1px 3px 0px #0000000D,
+        0px 6px 6px 0px #0000000A,
+        0px 13px 8px 0px #00000008,
+        0px 22px 9px 0px #00000003,
+        0px 35px 10px 0px #00000000;
+
+
+    .card-top {
+        display: flex;
+        justify-content: start;
+        align-items: start;
+        padding: 9px 4px 9px 16px;
+        border-bottom: 1px solid var(--card-border);
+
+        .card-img {
+            flex-shrink: 0;
+            margin-right: 12px;
+
+            img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+
+        ul {
+            display: flex;
+            margin: 0;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            padding: 0;
+
+            li {
+                padding: 2px 8px;
+                white-space: nowrap;
+                background-color: var(--color-bg-5);
+                border-radius: 16px;
+                color: var(--inbox-status);
+                font-weight: 400;
+                font-size: 13px;
+                line-height: 140%;
+                margin-right: 8px;
+
+                &:last-child {
+                    margin-right: 0;
+                }
+
+            }
+        }
+    }
+
+    .card-middle {
+        padding: 15px 12px 15px;
+        display: flex;
+        align-items: center;
+
+        .inbox-search-box {
+            padding: 12px 80px 12px 16px;
+
+            &::placeholder {
+                color: var(--color-subtitle);
+                font-weight: 400;
+            }
+        }
+
+        .right-icons {
+            display: flex;
+            position: absolute;
+            align-items: center;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+
+            .upload-file {
+                margin-right: 12px;
+                cursor: pointer;
+            }
+
+            .dropdown-emoji {
+
+                .dropdown-toggle {
+                    background-color: unset;
+                    border: unset;
+                    padding: 0;
+                    min-width: unset;
+
+                    &::after {
+                        content: unset;
+                    }
+                }
+
+                .dropdown-menu {
+                    padding: 8px;
+                    border-radius: 12px;
+                    width: 300px;
+                    // display: flex;
+                    // align-items: start;
+                    padding-right: 30px;
+
+                    ul {
+                        padding: 0 0 5px;
+                        margin: 0;
+                        display: flex;
+                        align-items: center;
+                        flex-wrap: nowrap;
+                        overflow-x: auto;
+
+                        li {
+                            margin-right: 5px;
+                            white-space: nowrap;
+
+                            &:last-child {
+                                margin-right: 0;
+                            }
+
+                            a {
+                                display: flex;
+                                align-items: center;
+
+                                img {
+                                    height: 20px;
+                                    width: 20px;
+                                }
+                            }
+
+
+                        }
+                    }
+
+                    .dropdown-plus {
+                        padding-left: 5px;
+                        position: absolute;
+                        right: 4px;
+                        top: 6px;
+
+                        img {
+                            height: 24px;
+                            width: 24px;
+                            display: flex;
+                            align-items: center;
+                        }
+                    }
+                }
+            }
+
+        }
+
+        .card-right {
+            margin-left: 16px;
+            height: 40px;
+            width: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            background-color: var(--color-primary);
+            flex-shrink: 0;
+            transform: 0.2s ease-in-out;
+
+            &:hover {
+                // box-shadow: var(--btn-shadow-hover);
+            }
+
+            img {
+                height: 24px;
+                width: 24px;
+                flex-shrink: 0;
+            }
+
+        }
+    }
+}
+
+.dropdown-menu ul::-webkit-scrollbar {
+    height: 5px;
+
+}
+
+/* Track */
+.dropdown-menu ul::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+/* Handle */
+.dropdown-menu ul::-webkit-scrollbar-thumb {
+    background: #F63A52;
+
+}
+
+/* Handle on hover */
+.dropdown-menu ul::-webkit-scrollbar-thumb:hover {
+    background: #F63A52;
+    opacity: 0.5;
+}
+
+@media only screen and (max-width: 767px) {
+    .btm-search-box {
+        // margin: 20px 10px;
+        width: auto;
+
+        .card-middle {
+            padding: 16px 8px;
+
+            .inbox-search-box {
+                padding: 12px 70px 12px 8px;
+            }
+
+            .card-right {
+                margin-left: 9px;
+            }
+
+            .right-icons {
+                right: 10px;
+
+                .dropdown-emoji {
+                    .dropdown-menu {
+                        width: 280px;
+                    }
+                }
+
+                .upload-file {
+                    margin-right: 4px;
+                }
+            }
+        }
+    }
+
+}
+
+
+@media only screen and (max-width: 375px) {
+    .btm-search-box {
+        .card-middle {
+            .right-icons {
+                .upload-file {
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+                }
+
+                .dropdown-emoji {
+                    .dropdown-toggle {
+                        img {
+                            width: 20px;
+                            height: 20px;
+                        }
+                    }
+                }
+            }
+
+            .card-right {
+                img {
+                    width: 20px;
+                    height: 20px;
+                }
+            }
+        }
+    }
+}

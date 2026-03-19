@@ -1,0 +1,127 @@
+.addOnCard {
+    border-radius: 12px;
+    background-color: var(--color-bg-white);
+    padding: 12px 8px;
+    border: 1px solid var(--color-bg-light);
+    height: 100%;
+
+    .addOnCardBody {
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+}
+
+.addOnCardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+
+    h6 {
+        margin: 0;
+        font-weight: 500;
+        font-size: 13px;
+        letter-spacing: 0px;
+        color: var(--color-title);
+    }
+}
+
+.activeBadge {
+    background-color: var(--success-color) !important;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    border-radius: 8px;
+    padding: 2px 8px;
+    color: var(--color-title);
+}
+
+.statusBox {
+    background-color: var(--color-bg-2);
+    border-radius: 12px;
+    padding: 12px 8px;
+    margin-bottom: 8px;
+
+    .statusLabel {
+        font-weight: 400;
+        font-size: 12px;
+        letter-spacing: 0px;
+        color: var(--color-title);
+        margin-bottom: 4px;
+    }
+
+    .statusCounter {
+        font-weight: 600;
+        font-size: 16px;
+        color: var(--color-title);
+        letter-spacing: 0px;
+    }
+
+    .statusProgress {
+        height: 7px;
+        background-color: var(--color-bg-white);
+
+        .progress-bar {
+            background-color: var(--chip-bg-color);
+        }
+    }
+}
+
+.dateInfo {
+    margin-bottom: 20px;
+
+    .dateInfoList {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 8px;
+
+        p {
+            font-size: 12px;
+            letter-spacing: 0px;
+            margin-bottom: 0;
+            display: flex;
+            align-items: center;
+
+        }
+    }
+
+    .dateLabel {
+        color: var(--color-subtitle);
+        font-weight: 400;
+    }
+
+    .dateValue {
+        color: var(--color-title);
+        font-weight: 500;
+    }
+}
+
+.cancelBtn {
+    width: 100%;
+    box-shadow: 0px 0px 2px 0px #E0E0E0, 0px 1px 4px -2px #18274B05, 0px 4px 4px -2px #18274B0F;
+    border-radius: 8px;
+    padding: 5px 12px;
+    border: none;
+    display: block;
+    text-align: center;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 1.4;
+    letter-spacing: 0px;
+    color: var(--color-text-2);
+    background-color: var(--color-bg-white);
+    outline: none;
+    margin-top: auto;
+
+    &:hover,
+    &:focus,
+    &:active {
+        background-color: var(--color-bg-light);
+        color: var(--color-text-2);
+    }
+
+}
